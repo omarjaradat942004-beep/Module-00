@@ -5,7 +5,7 @@ Original prompt:
 write me an email for my boss
 
 Result:
-Subject: Move to Magrathea 
+Subject: Hello [Boss's name], Move to Magrathea 
 
 
 
@@ -38,7 +38,7 @@ Subject: Lumio's move to Magrathea - questions on dates, preparation and what is
 
 Hi Marek,
 
-I have decided to follow Lumio to Magrathea and I'm planning to move in 5 weeks, with my partner and our two children (9 and 6). To organise this properly, and to plan it around the AUBE launch for Bazar Betelgeuse in 6 weeks, I'd like to clarify how the move will work.
+I have decided to follow Lumio to MagClauderathea and I'm planning to move in 5 weeks, with my partner and our two children (9 and 6). To organise this properly, and to plan it around the AUBE launch for Bazar Betelgeuse in 6 weeks, I'd like to clarify how the move will work.
 
 1. Date and time: What is the exact date and time of the move, and when is the first working day at the new headquarters? Is there a transition period during which we work from both places?
 2. Preparation: What does each person need to prepare (equipment, files, workstation, paperwork), and by when? Are there any deadlines or documents to sign?
@@ -131,7 +131,7 @@ MESSAGE 3
 
 - Original prompt: explain pensions
 
-- Result: Claude gave a long, generic overview explaining that a pension is money set aside during working life to provide income in retirement. It covered state, workplace and personal pensions and how a defined contribution pension works, with no connection to my situation.
+- Result:  A pension is money set aside during your working life
 
 - Improved prompt: for pensions: explain them simply to your 9-year-old, who is asking you why their grandmother doesn't work any more
 
