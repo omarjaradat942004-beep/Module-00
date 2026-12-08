@@ -1,28 +1,13 @@
 MESSAGE 1
-Tool used: Claude
+-Tool used: Claude
 
 Original prompt:
-write me an email for my boss about the fact we are moving to a new place of working to ask about the incoming changes
+write me an email for my boss
 
 Result:
-Subject: Move to Magrathea - questions about the upcoming changes
+Subject: Move to Magrathea 
 
-Hello [Boss's name],
 
-I have decided to follow Lumio to Magrathea and I am planning to move in 5 weeks. To prepare properly, I would like to ask about the changes that come with the relocation.
-
-1. Timeline: what is the date of the first working day at the new headquarters, and will there be a transition period?
-2. Role and team: will my position, my team and my reporting line stay the same?
-3. Working conditions: will my salary, working hours and contract terms change? Will remote or hybrid work be possible during the transition?
-4. Relocation support: does the company offer any help with moving costs, temporary housing or travel?
-5. Practical details: where exactly will the new offices be, and is there anything I need to do or sign before the move?
-
-I also have a request. I am giving notice on my flat in Light City, and my landlord requires proof of my relocation to shorten the notice period. Could you please provide me with a short certificate or letter confirming that Lumio is moving its headquarters from Light City to Magrathea and that I am being transferred with it? I would need it as soon as possible, ideally this week.
-
-Thank you in advance for your help. I am happy to discuss any of this in a meeting if that is easier.
-
-Best regards,
-Tarin Voss
 
 Improved prompt:
 Who you are Project manager at Lumio, a 40-person company that makes lamps and
@@ -70,10 +55,7 @@ Tarin Voss
 Project Manager, Lumio
 
 What made the difference:
-- Provided specific questions instead of a general request.
-- Clarified the purpose and context of the email.
-- Specified the desired tone and structure.
-- Included relevant personal circumstances, particularly the need to relocate with a family of four.
+- Specified the desired tone and structure..
 
 
 
@@ -85,22 +67,13 @@ What made the difference:
 
 
 MESSAGE 2
-Tool used: Claude
+-Tool used: Claude
 
 Original prompt:
 dinner idea
 
 Result:
 Since you're busy with a move, here's something easy: **shakshuka**.
-
-- Sauté a chopped onion and a bell pepper in olive oil, then add 2 minced garlic cloves, 1 tsp cumin, 1 tsp paprika and a pinch of chili.
-- Pour in a can of crushed tomatoes and simmer for 10 minutes until thick.
-- Make small wells in the sauce, crack in 4 eggs, cover, and cook for 5 to 7 minutes until the whites are set.
-- Top with parsley or feta and serve with warm bread.
-
-It's one pan, takes about 25 minutes, and uses ingredients you probably already have. It's also easy to pack up once the boxes start filling.
-
-If you want something different, tell me what you have in the fridge or whether you'd like something heartier, and I'll suggest another.
 
 Improved prompt:
 for dinner: a meal for your household of 4, including 2 children, quick to make between two moving
@@ -119,7 +92,10 @@ Result:
 - 100 ml cream or a spoonful of cream cheese
 - 2 handfuls of spinach
 - Salt, pepper, a pinch of paprika
-- Grated cheese to serve
+- Grated cheese to serve- Provided specific questions instead of a general request.
+- Clarified the purpose and context of the email.
+- Specified the desired tone and structure.
+- Included relevant personal circumstances, particularly the need to relocate with a family of four.
 
 **Steps**
 1. Brown the sausage or chicken with the onion in a large pot for 5 minutes, then add the garlic and paprika.
@@ -136,10 +112,6 @@ If you'd like something even faster, say so and I'll suggest a no-cook option, s
 
 What made the difference:
 - Provided specific questions instead of a general request.
-- Clarified the purpose and context of the email.
-- Specified the desired tone and structure.
-- Included relevant personal circumstances, particularly the need to relocate with a family of four.
-
 
 
 
@@ -154,66 +126,16 @@ What made the difference:
 
 
 MESSAGE 3
-Tool used: Claude
 
-Original prompt:
-explain pensions
+- Tool used: Claude
 
-Result:
-A pension is money set aside during your working life so you have income when you stop working. There are a few main types.
+- Original prompt: explain pensions
 
-**State (public) pensions.** The government pays these, usually funded by contributions that current workers and employers pay through payroll taxes or social security. The amount typically depends on how long you worked and what you earned, and you can claim it from a set retirement age.
+- Result: Claude gave a long, generic overview explaining that a pension is money set aside during working life to provide income in retirement. It covered state, workplace and personal pensions and how a defined contribution pension works, with no connection to my situation.
 
-**Workplace (occupational) pensions.** Your employer sets these up, and they come in two forms:
-- **Defined benefit (DB):** The plan promises a specific income in retirement, usually based on your salary and years of service. The employer or plan carries the investment risk. These are becoming rarer.
-- **Defined contribution (DC):** You and usually your employer pay into an investment account. What you get depends on how much goes in and how the investments perform, so you carry the risk. Most modern workplace plans are DC.
+- Improved prompt: for pensions: explain them simply to your 9-year-old, who is asking you why their grandmother doesn't work any more
 
-**Personal pensions.** You open and fund these yourself, usually if you're self-employed or want to save more. They work like DC plans.
-
-**How a DC pension works**
-1. Contributions go in each month, often a percentage of your salary, sometimes with an employer match or tax relief.
-2. The money is invested, typically in funds, and grows over decades through returns and compounding.
-3. At retirement age you can usually take a tax-free portion, then draw the rest as regular income, buy an annuity (guaranteed income for life), or withdraw flexibly. The exact rules depend on your country.
-
-**Why it matters**
-- Starting early makes a big difference, because growth compounds over time.
-- Employer matching is effectively free money, so it's worth contributing enough to get all of it.
-- Fees matter. Small differences in annual charges add up over 30 years.
-- When you change jobs or countries, you usually keep what you've built, but youResult: should check how to transfer or keep track of it. That's relevant if you're relocating.
-
-Pension rules, ages and tax treatment vary a lot between countries. If you tell me where you work, I can explain how it works there, and I'm not a financial advisor, so for personal decisions a qualified adviser is worth consulting.
-
-
-
-Improved prompt:
-for pensions: explain them simply to your 9-year-old, who is asking you why their grandmother
-doesn't work any more
-
-Result:
-Tool used: Claude
-
-Original prompt:
-write me an email for my boss about the fact we are moving to a new place of working to ask about the incoming changes
-
-Result:
-Hi Marek,
-
-I wanted to ask about the upcoming company relocation and get a better understanding of how things are expected to work after the move.
-
-I'm particularly interested in understanding what changes we should anticipate regarding the team's workflow, project management processes, responsibilities, and day-to-day operations.
-
-Could you share what the transition is expected to look like, what changes have already been planned, and whether there are any adjustments we should prepare for?
-
-I'd appreciate some clarity so I can plan accordingly and help ensure a smooth transition for the team.
-
-Best regards,
-[Your Name], accommodation, family assistance, administrative proceduretone.s, and work arrangements during the move.
-
-Improved prompt:
-for pensions: explain them simply to your 9-year-old, who is asking you why their grandmother
-doesn't work any more
-
-Result:Here's how you could explain it to your 9-year-old:
+- Result: Here's how you could explain it to your 9-year-old:
 
 "Grandma worked for a very long time, and when people get older, their bodies get tired and they deserve a long rest. So she stopped working. But everyone still needs money for food, for her home and for fun things, right?
 
@@ -228,11 +150,11 @@ If your child asks follow-up questions, here are some simple answers:
 - **"Why does it come every month?"** So it lasts for the rest of her life, like pocket money that doesn't run out.
 - **"Will I get one?"** Yes, if you start saving when you're working. The earlier you start, the bigger it gets.
 
-What made the difference:
-- Provided specific questions instead of a general request.
-- Clarified the purpose and context of the email.
-- Specified the desired tone and structure.
-- Included relevant personal circumstances, particularly the need to relocate with a family of four.
+
+- What made the difference: 
+- Explained the concept simplier by Specified specific age.
+
+
 
 
 
