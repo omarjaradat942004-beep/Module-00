@@ -1,9 +1,199 @@
 MESSAGE 1
-Tool used: ChatGPT
+Tool used: Claude
 
 Original prompt:
-"my company will move to another location i want to ask my boss how things will workout and change iam a Project manager at Lumio, a 40-person company that makes lamps and
-light fittings to prepare, what is covered Marek is my boss name …)."
+write me an email for my boss about the fact we are moving to a new place of working to ask about the incoming changes
+
+Result:
+Subject: Move to Magrathea - questions about the upcoming changes
+
+Hello [Boss's name],
+
+I have decided to follow Lumio to Magrathea and I am planning to move in 5 weeks. To prepare properly, I would like to ask about the changes that come with the relocation.
+
+1. Timeline: what is the date of the first working day at the new headquarters, and will there be a transition period?
+2. Role and team: will my position, my team and my reporting line stay the same?
+3. Working conditions: will my salary, working hours and contract terms change? Will remote or hybrid work be possible during the transition?
+4. Relocation support: does the company offer any help with moving costs, temporary housing or travel?
+5. Practical details: where exactly will the new offices be, and is there anything I need to do or sign before the move?
+
+I also have a request. I am giving notice on my flat in Light City, and my landlord requires proof of my relocation to shorten the notice period. Could you please provide me with a short certificate or letter confirming that Lumio is moving its headquarters from Light City to Magrathea and that I am being transferred with it? I would need it as soon as possible, ideally this week.
+
+Thank you in advance for your help. I am happy to discuss any of this in a meeting if that is easier.
+
+Best regards,
+Tarin Voss
+
+Improved prompt:
+Who you are Project manager at Lumio, a 40-person company that makes lamps and
+light fittings
+Where you live In a flat you rent in Light City, on the planet Ursa Minor Beta
+Your household You live with your partner and your 2 children, aged 9 and 6. 4 people
+at the table
+What's coming Lumio is moving its headquarters to the planet Magrathea, and you have
+decided to follow: you are moving in 5 weeks
+At work You are in charge of launching the AUBE range of lamps for the client
+Bazar Betelgeuse, a chain of 35 shops, planned in 6 weeks. Nothing
+is going to plan
+Your colleagues Marek (your manager), Sofia (designer), Thomas (production), Aiko
+(logistics), Léo (marketing)
+In 3 days Your friend Sam is coming for dinner. She is allergic to nuts
+Calendar The whole story starts today, the day you work on this subject. In the
+documents, years follow the galactic calendar: the current year is 7419
+WARNING This whole universe is fictional: its laws, its benefits and its companies exist nowhere
+but in your documents. Your AI does not know them. If it claims otherwise, it is making
+things up. For it to really help you, give it the documents
+
+
+for the email: ask Marek, your manager, how Lumio's move to Magrathea will work (exact date and
+time, what everyone has to prepare, what is covered…)
+
+Result:
+Subject: Lumio's move to Magrathea - questions on dates, preparation and what is covered
+
+Hi Marek,
+
+I have decided to follow Lumio to Magrathea and I'm planning to move in 5 weeks, with my partner and our two children (9 and 6). To organise this properly, and to plan it around the AUBE launch for Bazar Betelgeuse in 6 weeks, I'd like to clarify how the move will work.
+
+1. Date and time: What is the exact date and time of the move, and when is the first working day at the new headquarters? Is there a transition period during which we work from both places?
+2. Preparation: What does each person need to prepare (equipment, files, workstation, paperwork), and by when? Are there any deadlines or documents to sign?
+3. What is covered: Does Lumio cover transport of our belongings, travel for me and my family, temporary housing or other relocation costs? If so, what are the limits and how do we claim?
+4. Working conditions: Will my role, team and contract terms stay the same? Will there be any remote work during the transition?
+5. AUBE launch: Since the move falls one week before the launch, how should we organise the project (production with Thomas, logistics with Aiko, marketing with Léo, design with Sofia) so that the move doesn't disrupt it?
+
+I also have one request. I am giving notice on my flat in Light City and need proof that I am being relocated by my employer to shorten my notice period. Could you provide a short certificate confirming that Lumio is moving its headquarters from Light City to Magrathea and that I am being transferred with it? I'd need it as soon as possible, ideally this week.
+
+Could we find 15 minutes in the next few days to go through this? Thanks for your help.
+
+Best regards,
+Tarin Voss
+Project Manager, Lumio
+
+What made the difference:
+- Provided specific questions instead of a general request.
+- Clarified the purpose and context of the email.
+- Specified the desired tone and structure.
+- Included relevant personal circumstances, particularly the need to relocate with a family of four.
+
+
+
+
+
+
+
+
+
+
+MESSAGE 2
+Tool used: Claude
+
+Original prompt:
+dinner idea
+
+Result:
+Since you're busy with a move, here's something easy: **shakshuka**.
+
+- Sauté a chopped onion and a bell pepper in olive oil, then add 2 minced garlic cloves, 1 tsp cumin, 1 tsp paprika and a pinch of chili.
+- Pour in a can of crushed tomatoes and simmer for 10 minutes until thick.
+- Make small wells in the sauce, crack in 4 eggs, cover, and cook for 5 to 7 minutes until the whites are set.
+- Top with parsley or feta and serve with warm bread.
+
+It's one pan, takes about 25 minutes, and uses ingredients you probably already have. It's also easy to pack up once the boxes start filling.
+
+If you want something different, tell me what you have in the fridge or whether you'd like something heartier, and I'll suggest another.
+
+Improved prompt:
+for dinner: a meal for your household of 4, including 2 children, quick to make between two moving
+boxes
+
+Result:
+**One-pot creamy tomato pasta with sausage and spinach.** It uses one pot, takes about 20 minutes and needs almost no washing up.
+
+**Ingredients (4 people)**
+- 350 g short pasta (penne or fusilli)
+- 4 sausages or 300 g chicken, sliced (or a can of chickpeas for a vegetarian version)
+- 1 onion, chopped
+- 2 garlic cloves
+- 1 can (400 g) crushed tomatoes
+- 600 ml water or stock
+- 100 ml cream or a spoonful of cream cheese
+- 2 handfuls of spinach
+- Salt, pepper, a pinch of paprika
+- Grated cheese to serve
+
+**Steps**
+1. Brown the sausage or chicken with the onion in a large pot for 5 minutes, then add the garlic and paprika.
+2. Add the tomatoes, water and pasta. Season, bring to a boil, then simmer for 10 to 12 minutes, stirring now and then, until the pasta is tender and the sauce has thickened.
+3. Stir in the cream and spinach until wilted, about 1 minute.
+4. Serve with grated cheese.
+
+**Why it works for you**
+- The kids usually like it, and the spinach is nearly invisible.
+- You only need one pot and four bowls, which is useful when the kitchen is half packed.
+- You can keep the ingredients in your pantry box until the last day.
+
+If you'd like something even faster, say so and I'll suggest a no-cook option, such as wraps with whatever is in the fridge.
+
+What made the difference:
+- Provided specific questions instead of a general request.
+- Clarified the purpose and context of the email.
+- Specified the desired tone and structure.
+- Included relevant personal circumstances, particularly the need to relocate with a family of four.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+MESSAGE 3
+Tool used: Claude
+
+Original prompt:
+explain pensions
+
+Result:
+A pension is money set aside during your working life so you have income when you stop working. There are a few main types.
+
+**State (public) pensions.** The government pays these, usually funded by contributions that current workers and employers pay through payroll taxes or social security. The amount typically depends on how long you worked and what you earned, and you can claim it from a set retirement age.
+
+**Workplace (occupational) pensions.** Your employer sets these up, and they come in two forms:
+- **Defined benefit (DB):** The plan promises a specific income in retirement, usually based on your salary and years of service. The employer or plan carries the investment risk. These are becoming rarer.
+- **Defined contribution (DC):** You and usually your employer pay into an investment account. What you get depends on how much goes in and how the investments perform, so you carry the risk. Most modern workplace plans are DC.
+
+**Personal pensions.** You open and fund these yourself, usually if you're self-employed or want to save more. They work like DC plans.
+
+**How a DC pension works**
+1. Contributions go in each month, often a percentage of your salary, sometimes with an employer match or tax relief.
+2. The money is invested, typically in funds, and grows over decades through returns and compounding.
+3. At retirement age you can usually take a tax-free portion, then draw the rest as regular income, buy an annuity (guaranteed income for life), or withdraw flexibly. The exact rules depend on your country.
+
+**Why it matters**
+- Starting early makes a big difference, because growth compounds over time.
+- Employer matching is effectively free money, so it's worth contributing enough to get all of it.
+- Fees matter. Small differences in annual charges add up over 30 years.
+- When you change jobs or countries, you usually keep what you've built, but youResult: should check how to transfer or keep track of it. That's relevant if you're relocating.
+
+Pension rules, ages and tax treatment vary a lot between countries. If you tell me where you work, I can explain how it works there, and I'm not a financial advisor, so for personal decisions a qualified adviser is worth consulting.
+
+
+
+Improved prompt:
+for pensions: explain them simply to your 9-year-old, who is asking you why their grandmother
+doesn't work any more
+
+Result:
+Tool used: Claude
+
+Original prompt:
+write me an email for my boss about the fact we are moving to a new place of working to ask about the incoming changes
 
 Result:
 Hi Marek,
@@ -20,56 +210,30 @@ Best regards,
 [Your Name], accommodation, family assistance, administrative proceduretone.s, and work arrangements during the move.
 
 Improved prompt:
-who iam Project manager at Lumio, a 40-person company that makes lamps and
-light fittings
+for pensions: explain them simply to your 9-year-old, who is asking you why their grandmother
+doesn't work any more
 
-Where do I live In a flat you rent in Light City, on the planet Ursa Minor Beta
+Result:Here's how you could explain it to your 9-year-old:
 
-Your household You live with your partner and your 2 children, aged 9 and 6. 4 people
-at the table
+"Grandma worked for a very long time, and when people get older, their bodies get tired and they deserve a long rest. So she stopped working. But everyone still needs money for food, for her home and for fun things, right?
 
-What's coming Lumio is moving its headquarters to the planet Magrathea, and you have
-decided to follow: you are moving in 5 weeks
+That's where a pension comes in. A pension is like a big piggy bank. While Grandma was working, a little bit of money from every paycheck went into it. Her company and the government added some too. Over many years, it grew bigger and bigger.
 
-At work You are in charge of launching the AUBE range of lamps for the client
-Bazar Betelgeuse, a chain of 35 shops, planned in 6 weeks. Nothing
-is going to plan
+Now that she has stopped working, the piggy bank pays her a bit of money every month. So she can rest, see her friends, and spoil you a little, without having to go to work.
 
-Your colleagues Marek (your manager), Sofia (designer), Thomas (production), Aiko
-(logistics), Léo (marketing)
+One day, when you are grown up and working, a little bit of your pay will go into your own piggy bank too, so you can have your own long rest when you're old."
 
-In 3 days Your friend Sam is coming for dinner. She is allergic to nuts
-
-Calendar The whole story starts today, the day you work on this subject. In the
-documents, years follow the galactic calendar: the current year is 7419
-
-sk Marek, your manager, how Lumio's move to Magrathea will work (exact date and
-time, what everyone has to prepare, what is covered…);
-
-write me an email for my boss
-
-Result:
-Hi Marek,
-
-As Lumio's relocation to Magrathea is approaching, I wanted to ask for some clarification about how the move will be organised.
-
-Could you please confirm the exact date and time of the relocation, and let me know what everyone needs to prepare before the move?
-
-I'd also like to understand what expenses and arrangements the company will cover, such as transportation, accommodation, moving personal belongings, and any other relocation-related costs.
-
-Additionally, will there be any changes to our working arrangements or responsibilities once we arrive in Magrathea?
-
-Since the move is only five weeks away, having these details would help me organise my family's relocation and plan ahead to minimise disruption to my work.
-
-Thank you for your time. I look forward to hearing from you.
-
-Best regards,
-[Your Name]
-Project Manager
-Lumio
+If your child asks follow-up questions, here are some simple answers:
+- **"Does she get bored?"** Many people love it. They have time for hobbies, gardening, travelling and grandchildren.
+- **"Why does it come every month?"** So it lasts for the rest of her life, like pocket money that doesn't run out.
+- **"Will I get one?"** Yes, if you start saving when you're working. The earlier you start, the bigger it gets.
 
 What made the difference:
 - Provided specific questions instead of a general request.
 - Clarified the purpose and context of the email.
 - Specified the desired tone and structure.
 - Included relevant personal circumstances, particularly the need to relocate with a family of four.
+
+
+
+
