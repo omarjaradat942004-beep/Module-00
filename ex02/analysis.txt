@@ -1,26 +1,27 @@
 1. NOTICE PERIOD IN THE LEASE
-Three (3) months (Article 6.1 of the lease), given by recorded delivery with
+Three (3) months (Article 6.1 of the lease), by recorded delivery with
 acknowledgement of receipt, by bailiff's notice, or by hand against a signed receipt.
 
 2. REDUCED NOTICE PERIOD
 - Possible: yes
-- Reason(s): (1) The home is in Light City, a high-demand rental area listed in
-  the appendix. (2) I am being relocated by my employer (Lumio is moving its
-  headquarters to Magrathea). The reason must be stated in the letter and proof
-  provided with it, otherwise the three-month period applies.
-- Article(s) of the Housing Code: L-213 1° (high-demand area) and L-213 2°
-  (relocation by employer); L-212 (general rule); L-210 (mandatory provisions)
+- Reason(s): (1) The flat is in Light City, a high-demand rental area listed in the
+  appendix of the Housing Code. (2) I am being relocated by my employer (Lumio is
+  moving its headquarters to Magrathea). The reason must be stated in the letter and
+  proof enclosed, otherwise the three-month period applies.
+- Article(s) of the Housing Code: Article L-213: "The notice period is reduced to one
+  month in the following cases: 1° the home is located in a high-demand rental area...;
+  2° the tenant ... is relocated by their employer..." Also L-212 (general notice rule)
+  and L-210 (provisions are mandatory, so Article 6.1 of the lease cannot override them).
 
 3. EARLIEST DEPARTURE
 - Letter sent: today
-- Estimated receipt by the landlord: in 3 days (assumption; under L-214 the
-  notice period starts on receipt, not on sending)
-- Earliest possible departure: in about 34 days (around 11 January 2027), i.e.
-  one month after receipt
+- Estimated receipt by the landlord: in 3 days (assumption; under L-214 the notice
+  period starts when the landlord RECEIVES the letter, not when it is sent)
+- Earliest possible departure: in about 34 days, one month after receipt
 - Compatible with the move in 5 weeks: yes
-- Explanation: 5 weeks is 35 days, so the margin is only about one day. Under
-  L-215 rent is owed only for the one-month notice period, so there is no extra
-  rent. Send the letter today, and if possible hand-deliver it against a signed
+- Explanation: 5 weeks is 35 days, so the margin is only about 1 day. Under L-215 I
+  owe rent and charges only for the one-month notice period, so there is no extra
+  rent. To stay safe, send the letter today, or hand-deliver it against a signed
   receipt so the period starts immediately.
 
 4. FORBIDDEN CLAUSES
