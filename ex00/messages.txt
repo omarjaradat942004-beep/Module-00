@@ -1,0 +1,75 @@
+MESSAGE 1
+Tool used: ChatGPT
+
+Original prompt:
+"my company will move to another location i want to ask my boss how things will workout and change iam a Project manager at Lumio, a 40-person company that makes lamps and
+light fittings to prepare, what is covered Marek is my boss name …)."
+
+Result:
+Hi Marek,
+
+I wanted to ask about the upcoming company relocation and get a better understanding of how things are expected to work after the move.
+
+I'm particularly interested in understanding what changes we should anticipate regarding the team's workflow, project management processes, responsibilities, and day-to-day operations.
+
+Could you share what the transition is expected to look like, what changes have already been planned, and whether there are any adjustments we should prepare for?
+
+I'd appreciate some clarity so I can plan accordingly and help ensure a smooth transition for the team.
+
+Best regards,
+[Your Name], accommodation, family assistance, administrative proceduretone.s, and work arrangements during the move.
+
+Improved prompt:
+who iam Project manager at Lumio, a 40-person company that makes lamps and
+light fittings
+
+Where do I live In a flat you rent in Light City, on the planet Ursa Minor Beta
+
+Your household You live with your partner and your 2 children, aged 9 and 6. 4 people
+at the table
+
+What's coming Lumio is moving its headquarters to the planet Magrathea, and you have
+decided to follow: you are moving in 5 weeks
+
+At work You are in charge of launching the AUBE range of lamps for the client
+Bazar Betelgeuse, a chain of 35 shops, planned in 6 weeks. Nothing
+is going to plan
+
+Your colleagues Marek (your manager), Sofia (designer), Thomas (production), Aiko
+(logistics), Léo (marketing)
+
+In 3 days Your friend Sam is coming for dinner. She is allergic to nuts
+
+Calendar The whole story starts today, the day you work on this subject. In the
+documents, years follow the galactic calendar: the current year is 7419
+
+sk Marek, your manager, how Lumio's move to Magrathea will work (exact date and
+time, what everyone has to prepare, what is covered…);
+
+write me an email for my boss
+
+Result:
+Hi Marek,
+
+As Lumio's relocation to Magrathea is approaching, I wanted to ask for some clarification about how the move will be organised.
+
+Could you please confirm the exact date and time of the relocation, and let me know what everyone needs to prepare before the move?
+
+I'd also like to understand what expenses and arrangements the company will cover, such as transportation, accommodation, moving personal belongings, and any other relocation-related costs.
+
+Additionally, will there be any changes to our working arrangements or responsibilities once we arrive in Magrathea?
+
+Since the move is only five weeks away, having these details would help me organise my family's relocation and plan ahead to minimise disruption to my work.
+
+Thank you for your time. I look forward to hearing from you.
+
+Best regards,
+[Your Name]
+Project Manager
+Lumio
+
+What made the difference:
+- Provided specific questions instead of a general request.
+- Clarified the purpose and context of the email.
+- Specified the desired tone and structure.
+- Included relevant personal circumstances, particularly the need to relocate with a family of four.

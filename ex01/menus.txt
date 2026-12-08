@@ -1,0 +1,84 @@
+
+FOOD SPOTTED IN THE FRIDGE
+- Skyr yogurt
+- Strawberries
+- Eggs
+- Cream cheese (St Môret)
+- Cheese
+- Sliced meat
+- Lettuce and salad greens
+- Cherry tomatoes
+- Grated carrots
+- Grapes
+- Pineapple
+- Carrots
+- Red and green bell peppers
+- Apples
+- Oranges
+- Pickles
+- Mustard
+- Ketchup
+- Mayonnaise
+- Milk
+- Orange juice
+- Almond milk
+- Coca-Cola
+- Sparkling water
+
+DINNERS FOR THE NEXT 5 DAYS
+| Day   | Dish                              | People | Fridge items used                         | Preparation time |
+|-------|-----------------------------------|--------|-------------------------------------------|------------------|
+| Day 1 | Cheese and vegetable omelette     | 4      | Eggs, cheese, tomatoes, lettuce, carrots  | 20 min           |
+| Day 2 | Creamy tomato and cheese pasta    | 4      | Cream cheese, tomatoes, cheese            | 25 min           |
+| Day 3 | Chicken and vegetable rice        | 5      | Carrots, peppers, tomatoes, lemon         | 30 min           |
+| Day 4 | Cheese and vegetable sandwiches   | 4      | Cheese, lettuce, tomatoes, pickles        | 20 min           |
+| Day 5 | Chicken and vegetable wraps       | 4      | Lettuce, tomatoes, carrots, yogurt        | 25 min           |
+
+SHOPPING LIST
+
+Aisle: Meat and poultry
+| Item                  | Estimated price (JOD) |
+|-----------------------|----------------------|
+| Chicken breast (1.5kg)| 6.00                 |
+
+Aisle: Pasta, rice and grains
+| Item                  | Estimated price (JOD) |
+|-----------------------|----------------------|
+| Pasta (500g)          | 0.90                 |
+| Rice (1kg)            | 1.50                 |
+| Tortilla wraps        | 1.50                 |
+
+Aisle: Bakery
+| Item                  | Estimated price (JOD) |
+|-----------------------|----------------------|
+| Sandwich bread        | 0.75                 |
+
+Aisle: Dairy
+| Item                  | Estimated price (JOD) |
+|-----------------------|----------------------|
+| Shredded cheese       | 1.50                 |
+
+Aisle: Vegetables
+| Item                  | Estimated price (JOD) |
+|-----------------------|----------------------|
+| Onions (1kg)          | 0.75                 |
+| Garlic                | 0.25                 |
+| Cucumbers (1kg)       | 0.75                 |
+| Fresh parsley         | 0.25                 |
+
+Aisle: Pantry
+| Item                  | Estimated price (JOD) |
+|-----------------------|----------------------|
+| Cooking oil           | 2.00                 |
+| Tomato sauce          | 1.00                 |
+| Salt and black pepper | 0.75                 |
+
+Total: 17.90 JOD
+
+WARNING
+Day 3 is prepared for Sam, who has a nut allergy.
+- Do not use almond milk, pesto or nut-based sauces.
+- Check all ingredient labels for nuts and traces.
+- Use clean utensils and cooking surfaces.
+- Avoid cross-contamination.
+- Confirm with Sam that the ingredients are safe for her specific allergy.
